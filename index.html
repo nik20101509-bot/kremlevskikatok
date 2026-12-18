@@ -106,8 +106,8 @@ nav ul a:focus-visible{color:var(--ink)}
 .near{padding-top:16px}.near p{margin-top:12px;color:var(--mute);min-height:1.55em}.near a{color:var(--mute)}
 iframe.map{height:100%;min-height:380px}
 .navtel{font:600 15px var(--font-head);text-decoration:none;white-space:nowrap;padding:8px 4px;transition:color .25s}@media(hover:hover){.navtel:hover{color:var(--acc2)}[data-theme=eve] .navtel:hover{color:var(--acc)}}@media(max-width:900px){.navtel{display:none}}
-.bar{display:none}
-@media(max-width:700px){.bar{display:grid;grid-template-columns:1fr 1fr;gap:10px;position:fixed;left:0;right:0;bottom:0;z-index:40;padding:10px max(16px,env(safe-area-inset-right)) max(10px,env(safe-area-inset-bottom)) max(16px,env(safe-area-inset-left));background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(10px);border-top:1px solid var(--line)}.bar.one{grid-template-columns:1fr}.bar{transition:transform .35s cubic-bezier(.2,.8,.2,1)}.bar.off{transform:translateY(110%);pointer-events:none}.bar .btn{text-align:center;padding:12px 16px}html{scroll-padding-bottom:84px}footer{padding-bottom:calc(88px + env(safe-area-inset-bottom))}}
+.dock{display:none}
+@media(max-width:700px){.dock{display:grid;grid-template-columns:1fr 1fr;gap:10px;position:fixed;left:0;right:0;bottom:0;z-index:40;padding:10px max(16px,env(safe-area-inset-right)) max(10px,env(safe-area-inset-bottom)) max(16px,env(safe-area-inset-left));background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(10px);border-top:1px solid var(--line)}.dock.one{grid-template-columns:1fr}.dock{transition:transform .35s cubic-bezier(.2,.8,.2,1)}.dock.off{transform:translateY(110%);pointer-events:none}.dock .btn{text-align:center;padding:12px 16px}html{scroll-padding-bottom:84px}footer{padding-bottom:calc(88px + env(safe-area-inset-bottom))}}
 </style>
 </head>
 <body>
@@ -155,7 +155,7 @@ iframe.map{height:100%;min-height:380px}
 <iframe class="map" id="map" title="Карта проезда к катку" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
 <div class="soc" id="soc" role="group" aria-label="Мы в соцсетях" style="margin-top:22px"></div></div></section>
 </main><footer><div class="wrap" id="foot"></div></footer>
-<div class="bar" id="bar"><a class="btn" id="b-call" hidden>Позвонить</a><a class="btn ghost" id="b-route" target="_blank" rel="noopener">Маршрут</a></div>
+<div class="dock" id="bar"><a class="btn" id="b-call" hidden>Позвонить</a><a class="btn ghost" id="b-route" target="_blank" rel="noopener">Маршрут</a></div>
 
 <script>
 /* ============ ВСЁ СОДЕРЖИМОЕ САЙТА, ТОЛЬКО ЗДЕСЬ ============ */
